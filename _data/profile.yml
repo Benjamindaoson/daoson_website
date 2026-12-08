@@ -1,11 +1,11 @@
 # Public technical introduction. Employment histories and résumés are not published.
 name_zh: 赖建铭
 display_name: Benjamin Taoson
-home_lead_zh: 我构建大模型与智能体系统，探索机器人如何感知、记忆与行动。这里记录我的项目、实验与技术思考。
-home_lead_en: I build language-model and agent systems, and explore how robots perceive, remember, and act. This is where I share my projects, experiments, and technical thinking.
-home_background_zh: 智能体系统 · 模型后训练 · 机器人学习
-home_background_en: Agent systems · Model post-training · Robot learning
-summary_zh: 我关心 AI 如何从理解问题走向可靠行动。实践围绕两条方向展开：数字世界中的大模型与智能体，以及物理世界中的机器人学习。
-summary_en: "I am interested in how AI moves from understanding a problem to acting reliably. My work follows two directions: language models and agents in the digital world, and robot learning in the physical world."
-approach_zh: 我习惯从具体任务出发，把问题拆成可以实现和验证的步骤。做完一个系统，还要回头检查：结果从哪里来，换一个条件是否成立，失败又说明了什么。项目页面记录这些过程，也保留做出技术选择时的判断。
-approach_en: I start with a concrete task and break it into steps I can implement and test. After building a system, I ask where the result comes from, whether it holds under different conditions, and what failures reveal. The case studies document that process and the reasoning behind the design decisions.
+home_lead_zh: 构建能够自主学习、适应并持续改进的智能系统。
+home_lead_en: Building Intelligent Systems That Learn, Adapt, and Improve.
+home_background_zh: Foundation Models · Physical AI · Autonomous Agent Systems · AI for Science & AI for AI
+home_background_en: Foundation Models · Physical AI · Autonomous Agent Systems · AI for Science & AI for AI
+summary_zh: 我的研究关注智能系统如何获得能力、理解并适应物理世界、自主执行与改进，并进一步参与科学发现和 AI 技术创新。
+summary_en: My research explores how intelligent systems acquire capabilities, understand and adapt to the physical world, improve autonomously, and contribute to scientific discovery and advances in AI.
+approach_zh: 我坚持问题优先于算法、证据优先于想象、原创性优先于技术堆叠、可行性优先于宏大愿景，并以独立验证检验研究结论。我从具体问题出发，明确假设、设计实验、分析结果，并如实记录有效证据与局限。
+approach_en: I prioritize problems over algorithms, evidence over speculation, originality over technical accumulation, and feasibility over grand visions. I rely on independent verification. I start with concrete questions, formulate hypotheses, design experiments, analyze results, and document both supporting evidence and limitations.
