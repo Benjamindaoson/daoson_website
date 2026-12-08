@@ -18,12 +18,15 @@ bilingual: true
     <div class="page-actions"><a class="btn" href="{{ '/projects/' | relative_url }}"><span class="i18n i18n-zh">查看作品与研究</span><span class="i18n i18n-en">Explore the work</span></a><a class="text-link" href="{{ site.notes_url }}"><span class="i18n i18n-zh">阅读我的笔记</span><span class="i18n i18n-en">Read my notes</span> ↗</a></div>
   </header>
   <section class="content-section">
-    <h2><span class="i18n i18n-zh">两个方向，同一个问题</span><span class="i18n i18n-en">Two directions, a shared question</span></h2>
-    <p><span class="i18n i18n-zh">一个 AI 系统怎样利用证据做出判断，并在判断错误时修正行动？这连接了我在数字 AI 与物理 AI 中的兴趣。</span><span class="i18n i18n-en">How does an AI system use evidence to make a decision, and correct its actions when that decision is wrong? That question connects my interests in digital and physical AI.</span></p>
+    <h2><span class="i18n i18n-zh">四个相互关联的研究方向</span><span class="i18n i18n-en">Four Interconnected Research Directions</span></h2>
+    <p><span class="i18n i18n-zh">我的研究关注智能系统如何获得能力、适应物理世界、自主执行并持续改进，以及如何参与科学发现和 AI 技术创新。</span><span class="i18n i18n-en">My research explores how intelligent systems acquire capabilities, adapt to the physical world, act autonomously and improve, and contribute to scientific discovery and innovation in AI.</span></p>
     <div class="profile-directions">
-      <div><h3>Digital AI</h3><p><span class="i18n i18n-zh">从大模型到智能体系统，关注任务理解、工具使用、模型后训练与可靠性。项目涉及经营分析、多模态内容生产、领域微调和奖励建模。</span><span class="i18n i18n-en">Language models and agent systems, with a focus on task understanding, tool use, post-training, and reliability. Projects cover business analysis, multimodal content, domain fine-tuning, and reward modeling.</span></p><a class="text-link" href="{{ '/projects/#digital-ai' | relative_url }}"><span class="i18n i18n-zh">数字 AI 项目</span><span class="i18n i18n-en">Digital AI projects</span> →</a></div>
-      <div><h3>Physical AI</h3><p><span class="i18n i18n-zh">关注机器人学习、VLA、世界模型与闭环决策。以 SpatialMind 的二维仿真为起点，探索空间记忆、主动感知，以及环境变化后的纠错与恢复。</span><span class="i18n i18n-en">Robot learning, VLA policies, world models, and closed-loop decisions. SpatialMind's 2D simulation is a starting point for exploring spatial memory, active perception, and recovery when the environment changes.</span></p><a class="text-link" href="{{ '/projects/spatialmind/' | relative_url }}">SpatialMind →</a></div>
+      <div><h3>01. Foundation Models</h3><p>Pre-training · Post-training · Multimodal Foundation Models</p></div>
+      <div><h3>02. Physical AI</h3><p>World Models · Vision-Language-Action Models (VLA)</p></div>
+      <div><h3>03. Autonomous Agent Systems &amp; Recursive Self-Improvement</h3><p><span class="i18n i18n-zh">研究能够自主执行任务、评估结果并持续改进自身的智能体系统。</span><span class="i18n i18n-en">Intelligent agent systems that execute tasks, evaluate outcomes, and improve themselves.</span></p></div>
+      <div><h3>04. AI for Science &amp; AI for AI</h3><p><span class="i18n i18n-zh">聚焦生物医学与生物医药领域的科学发现，以及 AI 自主研究、原创思想与新技术创造。</span><span class="i18n i18n-en">Scientific discovery in biomedicine and pharmaceutical research, alongside AI that conducts research, generates original ideas, and creates new technologies.</span></p></div>
     </div>
+    <p><a class="text-link" href="{{ '/research/' | relative_url }}"><span class="i18n i18n-zh">查看完整研究方向</span><span class="i18n i18n-en">Explore the research agenda</span> →</a></p>
   </section>
   <section class="content-section">
     <h2><span class="i18n i18n-zh">我怎样做项目</span><span class="i18n i18n-en">How I approach a project</span></h2>
