@@ -10,6 +10,12 @@ bilingual: true
 ---
 {% assign profile = site.data.profile %}
 <article class="portfolio-page profile-page">
+  <header class="about-zh-header">
+    <p class="page-kicker">关于我</p>
+    <h1>赖建铭 <span>Benjamin Taoson</span></h1>
+    <p class="page-lead">{{ profile.summary_zh }}</p>
+    <div class="page-actions"><a class="btn" href="{{ '/projects/' | relative_url }}">查看作品与研究</a><a class="text-link" href="{{ '/contact/' | relative_url }}">联系我 →</a></div>
+  </header>
   <header class="about-en-hero about-en-hero-compact">
     <div class="about-en-identity">
       <p class="page-kicker">ABOUT</p>
