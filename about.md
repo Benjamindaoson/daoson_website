@@ -10,47 +10,42 @@ bilingual: true
 ---
 {% assign profile = site.data.profile %}
 <article class="portfolio-page profile-page">
-  <header class="portfolio-page-header about-zh-header">
-    <p class="page-kicker"><span class="i18n i18n-zh">关于我</span><span class="i18n i18n-en">ABOUT</span></p>
-    <h1>{{ profile.display_name }} <span class="about-english-name">{{ profile.name_zh }}</span></h1>
-    <p class="page-lead"><span class="i18n i18n-zh">{{ profile.summary_zh }}</span><span class="i18n i18n-en">{{ profile.summary_en }}</span></p>
-    <p><span class="i18n i18n-zh">这个网站收录项目的完整过程：问题怎么定义，为什么这样设计，做出了什么，以及实验结果说明了什么。</span><span class="i18n i18n-en">This site documents the full story behind each project: how I frame the problem, why I choose a design, what I build, and what the experiments show.</span></p>
-    <div class="page-actions"><a class="btn" href="{{ '/projects/' | relative_url }}"><span class="i18n i18n-zh">查看作品与研究</span><span class="i18n i18n-en">Explore the work</span></a><a class="text-link" href="{{ site.notes_url }}"><span class="i18n i18n-zh">阅读我的笔记</span><span class="i18n i18n-en">Read my notes</span> ↗</a></div>
-  </header>
   <header class="about-en-hero about-en-hero-compact">
     <div class="about-en-identity">
       <p class="page-kicker">ABOUT</p>
-      <h1>Benjamin Taoson</h1>
-      <p class="about-en-position">AI Researcher &amp; Engineer</p>
-      <p class="about-en-intro">Working on foundation models, physical AI, autonomous agents, and AI-driven discovery in biomedicine and AI itself.</p>
-      <div class="about-en-links"><a href="{{ '/research/' | relative_url }}">Research →</a><a href="{{ '/projects/' | relative_url }}">Projects →</a><a href="{{ '/contact/' | relative_url }}">Contact →</a></div>
+      <div class="about-en-title-line"><h1>Benjamin Taoson</h1><span>AI Researcher &amp; Engineer</span></div>
+      <p class="about-en-intro">I build and study intelligent systems across foundation models, physical AI, autonomous agents, and AI-driven scientific discovery.</p>
     </div>
-    <aside class="about-en-focus about-en-focus-compact">
-      <div><strong>Foundation Models</strong><span>Pre-training · Post-training · Multimodal</span></div>
-      <div><strong>Physical AI</strong><span>World Models · VLA</span></div>
-      <div><strong>Autonomous Agent Systems</strong><span>Recursive Self-Improvement</span></div>
-      <div><strong>AI for Science &amp; AI for AI</strong><span>Biomedical discovery · Original AI research</span></div>
-    </aside>
+    <div class="about-en-links">
+      <a href="{{ '/research/' | relative_url }}">Research →</a>
+      <a href="{{ '/projects/' | relative_url }}">Projects →</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact →</a>
+    </div>
   </header>
   <div class="about-en-only about-en-only-compact">
-    <section class="about-en-method about-en-method-compact">
-      <div class="about-en-section-heading"><p class="page-kicker">RESEARCH APPROACH</p><h2>Question first. Evidence always.</h2></div>
-      <div class="about-en-method-inline">
-        <p><strong>Define</strong> the unresolved problem before choosing an algorithm.</p>
-        <p><strong>Test</strong> with controlled experiments and meaningful baselines.</p>
-        <p><strong>Verify</strong> results independently and state their limitations.</p>
+    <section class="about-en-directions">
+      <div class="about-en-section-heading"><p class="page-kicker">RESEARCH DIRECTIONS</p></div>
+      <div class="about-en-directions-grid">
+        <article><span>01</span><div><strong>Foundation Models</strong><p>Pre-training · Post-training · Multimodal</p></div></article>
+        <article><span>02</span><div><strong>Physical AI</strong><p>World Models · VLA</p></div></article>
+        <article><span>03</span><div><strong>Autonomous Agent Systems</strong><p>Recursive Self-Improvement</p></div></article>
+        <article><span>04</span><div><strong>AI for Science &amp; AI for AI</strong><p>Biomedical discovery · Original AI research</p></div></article>
       </div>
     </section>
-    <section class="about-en-work about-en-work-compact">
-      <div class="about-en-section-heading"><p class="page-kicker">SELECTED WORK</p><h2>Selected projects</h2></div>
-      <div class="about-en-work-list about-en-work-list-compact">
-        <a href="{{ '/projects/reward-modeling-lab/' | relative_url }}"><strong>Reward Modeling Lab</strong><span>Foundation Models · Post-training</span><span class="about-en-arrow">↗</span></a>
-        <a href="{{ '/projects/rewardlens/' | relative_url }}"><strong>RewardLens</strong><span>Multimodal model evaluation</span><span class="about-en-arrow">↗</span></a>
-        <a href="{{ '/projects/spatialmind/' | relative_url }}"><strong>SpatialMind</strong><span>Physical AI · Robot decision-making</span><span class="about-en-arrow">↗</span></a>
-        <a href="{{ '/projects/enterprise-data-agent/' | relative_url }}"><strong>AI BA</strong><span>Agent systems · Business analytics</span><span class="about-en-arrow">↗</span></a>
+    <section class="about-en-approach">
+      <p class="page-kicker">RESEARCH APPROACH</p>
+      <p><strong>Question first.</strong> Define the gap. <strong>Evidence first.</strong> Test with controlled experiments. <strong>Independent validation.</strong> Report results and limitations.</p>
+    </section>
+    <section class="about-en-selected">
+      <div class="about-en-section-heading"><p class="page-kicker">SELECTED WORK</p></div>
+      <div class="about-en-selected-links">
+        <a href="{{ '/projects/reward-modeling-lab/' | relative_url }}">Reward Modeling Lab <span>↗</span></a>
+        <a href="{{ '/projects/rewardlens/' | relative_url }}">RewardLens <span>↗</span></a>
+        <a href="{{ '/projects/spatialmind/' | relative_url }}">SpatialMind <span>↗</span></a>
+        <a href="{{ '/projects/enterprise-data-agent/' | relative_url }}">AI BA <span>↗</span></a>
       </div>
     </section>
-    <footer class="about-en-footer"><span>Research discussions and technical collaboration are welcome.</span><a href="{{ '/contact/' | relative_url }}">Get in touch →</a></footer>
+    <footer class="about-en-footer"><span>Research discussions and technical collaboration welcome.</span><a href="{{ '/contact/' | relative_url }}">Get in touch →</a></footer>
   </div>
   <div class="about-zh-only">
 <section class="content-section">
