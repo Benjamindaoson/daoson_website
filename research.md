@@ -9,7 +9,7 @@ portfolio_shell: true
 bilingual: true
 ---
 
-<article class="portfolio-page">
+<article class="portfolio-page research-page">
   <header class="portfolio-page-header">
     <p class="page-kicker">RESEARCH AGENDA</p>
     <h1><span class="i18n i18n-zh">研究方向</span><span class="i18n i18n-en">Research</span></h1>
