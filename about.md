@@ -17,7 +17,39 @@ bilingual: true
     <p><span class="i18n i18n-zh">这个网站收录项目的完整过程：问题怎么定义，为什么这样设计，做出了什么，以及实验结果说明了什么。</span><span class="i18n i18n-en">This site documents the full story behind each project: how I frame the problem, why I choose a design, what I build, and what the experiments show.</span></p>
     <div class="page-actions"><a class="btn" href="{{ '/projects/' | relative_url }}"><span class="i18n i18n-zh">查看作品与研究</span><span class="i18n i18n-en">Explore the work</span></a><a class="text-link" href="{{ site.notes_url }}"><span class="i18n i18n-zh">阅读我的笔记</span><span class="i18n i18n-en">Read my notes</span> ↗</a></div>
   </header>
-  <section class="content-section">
+  <div class="about-en-only">
+    <section class="about-statement">
+      <p class="page-kicker">RESEARCH APPROACH</p>
+      <h2>Build from the question. Trust the evidence.</h2>
+      <p>I work across foundation models, physical AI, autonomous agent systems, and AI for Science and AI for AI. My approach is to identify a concrete unresolved problem, test whether the evidence supports it, and make the limits of each result explicit.</p>
+    </section>
+    <section class="about-principles">
+      <h2>How I work</h2>
+      <div class="about-principle-grid">
+        <article><span>01</span><h3>Problem first</h3><p>Start with a meaningful research or engineering gap, not a predetermined algorithm.</p></article>
+        <article><span>02</span><h3>Evidence first</h3><p>Ground claims in inspectable data, controlled experiments, and reproducible records.</p></article>
+        <article><span>03</span><h3>Feasibility matters</h3><p>Check data access, compute, cost, and implementation constraints before scaling effort.</p></article>
+        <article><span>04</span><h3>Independent validation</h3><p>Separate what has been implemented, what has been tested, and what remains unverified.</p></article>
+      </div>
+    </section>
+    <section class="about-current-work">
+      <h2>Selected work</h2>
+      <p>My projects connect model training and evaluation with agent systems and embodied intelligence. Each case study distinguishes my contribution, the implementation scope, experimental conditions, evidence, and limitations.</p>
+      <div class="about-work-links">
+        <a href="{{ '/projects/reward-modeling-lab/' | relative_url }}"><strong>Reward Modeling Lab</strong><span>Foundation model post-training</span></a>
+        <a href="{{ '/projects/rewardlens/' | relative_url }}"><strong>RewardLens</strong><span>Multimodal model evaluation</span></a>
+        <a href="{{ '/projects/spatialmind/' | relative_url }}"><strong>SpatialMind</strong><span>Physical AI and robot decision-making</span></a>
+        <a href="{{ '/projects/enterprise-data-agent/' | relative_url }}"><strong>AI BA</strong><span>Evidence-grounded agent engineering</span></a>
+      </div>
+    </section>
+    <section class="about-collaboration">
+      <h2>Research and collaboration</h2>
+      <p>I welcome thoughtful discussions on research questions, technical collaboration, and opportunities to build and evaluate intelligent systems.</p>
+      <a class="btn" href="{{ '/contact/' | relative_url }}">Get in touch →</a>
+    </section>
+  </div>
+  <div class="about-zh-only">
+<section class="content-section">
     <h2><span class="i18n i18n-zh">四个相互关联的研究方向</span><span class="i18n i18n-en">Four Interconnected Research Directions</span></h2>
     <p><span class="i18n i18n-zh">我的研究关注智能系统如何获得能力、适应物理世界、自主执行并持续改进，以及如何参与科学发现和 AI 技术创新。</span><span class="i18n i18n-en">My research explores how intelligent systems acquire capabilities, adapt to the physical world, act autonomously and improve, and contribute to scientific discovery and innovation in AI.</span></p>
     <div class="profile-directions">
@@ -45,4 +77,5 @@ bilingual: true
     <p><span class="i18n i18n-zh">项目之外，我把技术文章、源码阅读与学习记录整理在独立的<a href="{{ site.notes_url }}">知识星球 ↗</a>。欢迎带着一个工程问题、研究观察、合作想法或授课邀请来交流。</span><span class="i18n i18n-en">Beyond the projects, my technical writing, source-code reading, and learning notes live in a separate <a href="{{ site.notes_url }}">knowledge hub ↗</a>. I welcome engineering questions, research observations, collaboration ideas, and teaching invitations.</span></p>
     <a class="btn" href="{{ '/contact/' | relative_url }}"><span class="i18n i18n-zh">联系我</span><span class="i18n i18n-en">Get in touch</span></a>
   </section>
+  </div>
 </article>
