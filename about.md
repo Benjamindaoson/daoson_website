@@ -10,42 +10,61 @@ bilingual: true
 ---
 {% assign profile = site.data.profile %}
 <article class="portfolio-page profile-page">
-  <header class="portfolio-page-header">
+  <header class="portfolio-page-header about-zh-header">
     <p class="page-kicker"><span class="i18n i18n-zh">关于我</span><span class="i18n i18n-en">ABOUT</span></p>
     <h1>{{ profile.display_name }} <span class="about-english-name">{{ profile.name_zh }}</span></h1>
     <p class="page-lead"><span class="i18n i18n-zh">{{ profile.summary_zh }}</span><span class="i18n i18n-en">{{ profile.summary_en }}</span></p>
     <p><span class="i18n i18n-zh">这个网站收录项目的完整过程：问题怎么定义，为什么这样设计，做出了什么，以及实验结果说明了什么。</span><span class="i18n i18n-en">This site documents the full story behind each project: how I frame the problem, why I choose a design, what I build, and what the experiments show.</span></p>
     <div class="page-actions"><a class="btn" href="{{ '/projects/' | relative_url }}"><span class="i18n i18n-zh">查看作品与研究</span><span class="i18n i18n-en">Explore the work</span></a><a class="text-link" href="{{ site.notes_url }}"><span class="i18n i18n-zh">阅读我的笔记</span><span class="i18n i18n-en">Read my notes</span> ↗</a></div>
   </header>
+  <header class="about-en-hero">
+    <div class="about-en-identity">
+      <p class="page-kicker">ABOUT / RESEARCH &amp; ENGINEERING</p>
+      <h1>Benjamin Taoson</h1>
+      <p class="about-en-position">AI Researcher &amp; Engineer</p>
+      <p class="about-en-intro">I work on learning systems, autonomous agents, and intelligence in the physical world. I am also interested in how AI can contribute to biomedical discovery—and how AI can become a more capable researcher in its own right.</p>
+      <div class="about-en-links">
+        <a href="{{ '/research/' | relative_url }}">Research directions <span aria-hidden="true">→</span></a>
+        <a href="{{ '/projects/' | relative_url }}">Selected projects <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <aside class="about-en-focus">
+      <p class="page-kicker">CURRENT RESEARCH SCOPE</p>
+      <div><strong>Foundation Models</strong><span>Pre-training · Post-training · Multimodal</span></div>
+      <div><strong>Physical AI</strong><span>World Models · VLA</span></div>
+      <div><strong>Autonomous Agent Systems</strong><span>Recursive Self-Improvement</span></div>
+      <div><strong>AI for Science &amp; AI for AI</strong><span>Biomedical discovery · Original AI research</span></div>
+    </aside>
+  </header>
   <div class="about-en-only">
-    <section class="about-statement">
-      <p class="page-kicker">RESEARCH APPROACH</p>
-      <h2>Build from the question. Trust the evidence.</h2>
-      <p>I work across foundation models, physical AI, autonomous agent systems, and AI for Science and AI for AI. My approach is to identify a concrete unresolved problem, test whether the evidence supports it, and make the limits of each result explicit.</p>
-    </section>
-    <section class="about-principles">
-      <h2>How I work</h2>
-      <div class="about-principle-grid">
-        <article><span>01</span><h3>Problem first</h3><p>Start with a meaningful research or engineering gap, not a predetermined algorithm.</p></article>
-        <article><span>02</span><h3>Evidence first</h3><p>Ground claims in inspectable data, controlled experiments, and reproducible records.</p></article>
-        <article><span>03</span><h3>Feasibility matters</h3><p>Check data access, compute, cost, and implementation constraints before scaling effort.</p></article>
-        <article><span>04</span><h3>Independent validation</h3><p>Separate what has been implemented, what has been tested, and what remains unverified.</p></article>
+    <section class="about-en-method">
+      <div class="about-en-section-heading">
+        <p class="page-kicker">HOW I APPROACH RESEARCH</p>
+        <h2>From a clear question to defensible evidence.</h2>
+      </div>
+      <div class="about-en-method-grid">
+        <article><span class="about-en-number">01</span><h3>Frame the problem</h3><p>Identify the unresolved question and understand what existing methods already establish before choosing a technique.</p></article>
+        <article><span class="about-en-number">02</span><h3>Test the mechanism</h3><p>Design controlled experiments, meaningful baselines, and ablations that can distinguish a real effect from an attractive explanation.</p></article>
+        <article><span class="about-en-number">03</span><h3>Report the limits</h3><p>Keep results tied to their data, settings, and evaluation conditions. Separate implemented work from validated findings.</p></article>
       </div>
     </section>
-    <section class="about-current-work">
-      <h2>Selected work</h2>
-      <p>My projects connect model training and evaluation with agent systems and embodied intelligence. Each case study distinguishes my contribution, the implementation scope, experimental conditions, evidence, and limitations.</p>
-      <div class="about-work-links">
-        <a href="{{ '/projects/reward-modeling-lab/' | relative_url }}"><strong>Reward Modeling Lab</strong><span>Foundation model post-training</span></a>
-        <a href="{{ '/projects/rewardlens/' | relative_url }}"><strong>RewardLens</strong><span>Multimodal model evaluation</span></a>
-        <a href="{{ '/projects/spatialmind/' | relative_url }}"><strong>SpatialMind</strong><span>Physical AI and robot decision-making</span></a>
-        <a href="{{ '/projects/enterprise-data-agent/' | relative_url }}"><strong>AI BA</strong><span>Evidence-grounded agent engineering</span></a>
+
+    <section class="about-en-work">
+      <div class="about-en-section-heading">
+        <p class="page-kicker">SELECTED WORK</p>
+        <h2>Research questions, tested through real systems.</h2>
+      </div>
+      <div class="about-en-work-list">
+        <a href="{{ '/projects/reward-modeling-lab/' | relative_url }}"><span class="about-en-work-domain">FOUNDATION MODELS</span><strong>Reward Modeling Lab</strong><span class="about-en-work-desc">Post-training, preference evaluation, and shortcut analysis.</span><span class="about-en-arrow">↗</span></a>
+        <a href="{{ '/projects/rewardlens/' | relative_url }}"><span class="about-en-work-domain">MULTIMODAL LEARNING</span><strong>RewardLens</strong><span class="about-en-work-desc">Controlled visual interventions to examine model behavior.</span><span class="about-en-arrow">↗</span></a>
+        <a href="{{ '/projects/spatialmind/' | relative_url }}"><span class="about-en-work-domain">PHYSICAL AI</span><strong>SpatialMind</strong><span class="about-en-work-desc">Spatial memory, robot search, and decision-making in simulation.</span><span class="about-en-arrow">↗</span></a>
+        <a href="{{ '/projects/enterprise-data-agent/' | relative_url }}"><span class="about-en-work-domain">AGENT SYSTEMS</span><strong>AI BA · Business Analytics</strong><span class="about-en-work-desc">An evidence-grounded workflow for business investigation.</span><span class="about-en-arrow">↗</span></a>
       </div>
     </section>
-    <section class="about-collaboration">
-      <h2>Research and collaboration</h2>
-      <p>I welcome thoughtful discussions on research questions, technical collaboration, and opportunities to build and evaluate intelligent systems.</p>
-      <a class="btn" href="{{ '/contact/' | relative_url }}">Get in touch →</a>
+
+    <section class="about-en-collab">
+      <div><p class="page-kicker">CONTACT</p><h2>Have a research question or a problem worth investigating?</h2><p>I welcome thoughtful research discussions and technical collaborations.</p></div>
+      <a class="about-en-contact-link" href="{{ '/contact/' | relative_url }}">Get in touch <span aria-hidden="true">→</span></a>
     </section>
   </div>
   <div class="about-zh-only">
