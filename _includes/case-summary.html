@@ -1,12 +1,21 @@
 {% assign detail = site.data.case_details[include.project_id] %}
+{% assign evidence_project = site.data.projects | where: "id", include.project_id | first %}
 {% if detail %}
-<section class="case-summary" aria-label="项目概览 / Project overview">
-  <dl>
-    {% if detail.contribution_zh and detail.contribution_en %}<div><dt><span class="i18n i18n-zh">我的贡献</span><span class="i18n i18n-en">My contribution</span></dt><dd><span class="i18n i18n-zh">{{ detail.contribution_zh }}</span><span class="i18n i18n-en">{{ detail.contribution_en }}</span></dd></div>{% endif %}
-    <div><dt><span class="i18n i18n-zh">项目范围</span><span class="i18n i18n-en">Scope</span></dt><dd><span class="i18n i18n-zh">{{ detail.scope_zh }}</span><span class="i18n i18n-en">{{ detail.scope_en }}</span></dd></div>
-    <div><dt><span class="i18n i18n-zh">关键取舍</span><span class="i18n i18n-en">Key decision</span></dt><dd><span class="i18n i18n-zh">{{ detail.decision_zh }}</span><span class="i18n i18n-en">{{ detail.decision_en }}</span></dd></div>
-    <div><dt><span class="i18n i18n-zh">已完成的产物</span><span class="i18n i18n-en">Available artifacts</span></dt><dd><span class="i18n i18n-zh">{{ detail.artifacts_zh }}</span><span class="i18n i18n-en">{{ detail.artifacts_en }}</span></dd></div>
-    <div><dt><span class="i18n i18n-zh">验证与边界</span><span class="i18n i18n-en">Validation &amp; limits</span></dt><dd><span class="i18n i18n-zh">{{ detail.verified_zh }}</span><span class="i18n i18n-en">{{ detail.verified_en }}</span> <a href="{{ detail.evidence_url }}"><span class="i18n i18n-zh">核查记录 ↗</span><span class="i18n i18n-en">Evidence ↗</span></a></dd></div>
+<section class="case-summary" aria-label="Project contribution and validation / 项目贡献与验证">
+  <dl class="case-summary-grid">
+    {% if detail.contribution_zh and detail.contribution_en %}<div class="case-summary-item case-summary-contribution"><dt><span class="i18n i18n-zh">我的贡献</span><span class="i18n i18n-en">My contribution</span></dt><dd><span class="i18n i18n-zh">{{ detail.contribution_zh }}</span><span class="i18n i18n-en">{{ detail.contribution_en }}</span></dd></div>{% endif %}
+    <div class="case-summary-item"><dt><span class="i18n i18n-zh">项目范围</span><span class="i18n i18n-en">Scope</span></dt><dd><span class="i18n i18n-zh">{{ detail.scope_zh }}</span><span class="i18n i18n-en">{{ detail.scope_en }}</span></dd></div>
+    <div class="case-summary-item"><dt><span class="i18n i18n-zh">关键设计决策</span><span class="i18n i18n-en">Key design decision</span></dt><dd><span class="i18n i18n-zh">{{ detail.decision_zh }}</span><span class="i18n i18n-en">{{ detail.decision_en }}</span></dd></div>
+    <div class="case-summary-item"><dt><span class="i18n i18n-zh">已交付产物</span><span class="i18n i18n-en">Deliverables</span></dt><dd><span class="i18n i18n-zh">{{ detail.artifacts_zh }}</span><span class="i18n i18n-en">{{ detail.artifacts_en }}</span></dd></div>
+    <div class="case-summary-item case-summary-validation"><dt><span class="i18n i18n-zh">验证结果与局限</span><span class="i18n i18n-en">Validation and limitations</span></dt><dd><span class="i18n i18n-zh">{{ detail.verified_zh }}</span><span class="i18n i18n-en">{{ detail.verified_en }}</span></dd></div>
   </dl>
+  <div class="case-evidence-links">
+    <span class="case-evidence-label"><span class="i18n i18n-zh">公开证据</span><span class="i18n i18n-en">PUBLIC EVIDENCE</span></span>
+    {% if evidence_project.url %}<a href="{{ evidence_project.url }}" target="_blank" rel="noopener"><span class="i18n i18n-zh">源码仓库</span><span class="i18n i18n-en">Source repository</span> ↗</a>{% endif %}
+    {% if detail.evidence_url %}<a href="{{ detail.evidence_url }}" target="_blank" rel="noopener"><span class="i18n i18n-zh">验证记录 / 结果材料</span><span class="i18n i18n-en">Verification record / results</span> ↗</a>{% endif %}
+  </div>
+  {% if evidence_project.public_boundary_zh or evidence_project.public_boundary_en %}
+  <p class="case-public-boundary"><strong><span class="i18n i18n-zh">公开范围：</span><span class="i18n i18n-en">Public scope: </span></strong><span class="i18n i18n-zh">{{ evidence_project.public_boundary_zh }}</span><span class="i18n i18n-en">{{ evidence_project.public_boundary_en }}</span></p>
+  {% endif %}
 </section>
 {% endif %}
