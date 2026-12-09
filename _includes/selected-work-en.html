@@ -1,0 +1,50 @@
+{% assign home_projects = site.data.projects | where: "home_featured", true | sort: "home_order" %}
+<div class="home-project-grid-en" data-featured-projects>
+  {% for project in home_projects %}
+  <article class="home-project-card-en">
+    {% assign card_image = project.home_image | default: project.image_compact | default: project.image %}
+    {% if card_image %}
+    <a class="home-project-image-en" href="{{ project.case_url | relative_url }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ card_image | relative_url }}" alt="" loading="lazy">
+    </a>
+    {% endif %}
+    <div class="home-project-body-en">
+      <p class="home-project-meta-en">
+        {% if project.domain == 'physical' %}PHYSICAL AI{% else %}DIGITAL AI{% endif %}
+        <span aria-hidden="true"> · </span>{{ project.display_status_en }}
+      </p>
+      <h3><a href="{{ project.case_url | relative_url }}">{{ project.name_en }}</a></h3>
+      <p class="home-project-summary-en">
+        {% if project.id == 'enterprise-data-agent' %}
+          An evidence-grounded business analytics system connecting natural-language questions to data investigation and decision-ready reports.
+        {% elsif project.id == 'rewardlens' %}
+          A controlled visual evaluation of whether multimodal models respond to relevant changes while remaining stable under irrelevant ones.
+        {% elsif project.id == 'spatialmind' %}
+          A memory-guided robot search system that verifies remembered targets through observation and replans when the environment changes.
+        {% else %}
+          {{ project.summary_en }}
+        {% endif %}
+      </p>
+      <div class="home-project-result-en">
+        <strong>{{ project.home_metric_value | default: project.metric_value }}</strong>
+        <span>{{ project.home_metric_label_en | default: project.metric_label_en }}</span>
+      </div>
+      <p class="home-project-note-en">
+        {% if project.id == 'enterprise-data-agent' %}
+          Same analysis outputs across 10 cases; this measures finding selection, not revenue impact.
+        {% elsif project.id == 'rewardlens' %}
+          Attribute evaluation; both models have 80.5% static accuracy. The comparison is setting-specific.
+        {% elsif project.id == 'spatialmind' %}
+          Three-seed, single-scenario simulation result; not a general performance claim.
+        {% else %}
+          {{ project.metric_context_en }}
+        {% endif %}
+      </p>
+      <div class="home-project-actions-en">
+        <a href="{{ project.case_url | relative_url }}">Case study <span aria-hidden="true">→</span></a>
+        {% if project.url %}<a href="{{ project.url }}" target="_blank" rel="noopener">GitHub ↗</a>{% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
