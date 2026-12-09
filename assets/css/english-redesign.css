@@ -192,3 +192,24 @@ html[data-ui-lang="en"] .portfolio-footer-links button { font-size: .76rem; colo
 @media (prefers-reduced-motion: reduce) {
   html[data-ui-lang="en"] .home-research-overview .profile-directions > div { transition: none; }
 }
+
+/* Research and publication pages use the same restrained card language. */
+html[data-ui-lang="en"] .research-page .portfolio-page-header { padding-bottom: 4px; }
+html[data-ui-lang="en"] .research-page > .content-section {
+  margin-top: 12px; padding: 16px 18px; border: 1px solid #e1e6ed; border-radius: 11px; background: #fff;
+}
+html[data-ui-lang="en"] .research-page > .content-section h2 { font-size: 1.12rem; margin-bottom: 5px; }
+html[data-ui-lang="en"] .research-page > .content-section p { margin: 4px 0; font-size: .87rem; }
+html[data-ui-lang="en"] .research-page > .content-section .mono { color: #6a7890; font-size: .75rem; }
+html[data-ui-lang="en"] .research-page > .content-section:last-child { background: #f0f4f9; }
+html[data-ui-lang="en"] .publications-empty {
+  padding: 18px 20px; border: 1px dashed #cbd5e2; border-radius: 10px; background: #fff;
+}
+html[data-ui-lang="en"] .publications-empty p { margin: 0; color: #657187; font-size: .88rem; }
+html[data-ui-lang="en"] .portfolio-footer .footer-chinese-name { display: none; }
+html[data-ui-lang="en"] .portfolio-footer-inner { gap: 12px; }
+html[data-ui-lang="en"] .portfolio-footer-links { gap: 16px; }
+@media (min-width: 761px) {
+  html[data-ui-lang="en"] .research-page { max-width: 980px; }
+  html[data-ui-lang="en"] .research-page > .content-section:not(:last-child) { min-height: 110px; }
+}
