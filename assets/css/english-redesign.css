@@ -306,3 +306,59 @@ html[data-ui-lang="en"] .profile-page .portfolio-page-header > p:not(.page-kicke
 /* Language isolation: the compact project-card partial is English-only. */
 .home-project-grid-en { display: none; }
 html[data-ui-lang="en"] .home-project-grid-en { display: grid; }
+
+/* Case-study evidence system: concise hierarchy, inspectable sources, explicit limits. */
+html[data-ui-lang="en"] body.portfolio-site .post.case-paper{--paper-border:#e1e7ef;--paper-ink:#1b2a40;--paper-muted:#5c6a7e;padding-top:18px;padding-bottom:44px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-head{grid-template-columns:minmax(0,1fr) 210px;gap:24px;padding-bottom:17px}
+html[data-ui-lang="en"] body.portfolio-site .post-header.case-paper-title h1{font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.18;margin-bottom:8px}
+html[data-ui-lang="en"] body.portfolio-site .post-header.case-paper-title .post-description{font-size:.98rem;line-height:1.65}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-section-nav{gap:5px 19px;padding:7px 0;margin-bottom:21px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-section-nav a{min-height:31px;font-size:.76rem}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-block{margin-bottom:28px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-section-heading{margin-bottom:12px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-section-heading h2{font-size:1.35rem;color:#1d2c42}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-metric{padding:14px 15px;border:1px solid #e0e6ed;border-radius:9px;background:#fff}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-metric-value{color:#2458a6;font-size:clamp(1.45rem,2vw,1.9rem)}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-metric h3{font-size:.85rem;margin:7px 0 4px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-metric p{font-size:.74rem;line-height:1.55;color:#68768a}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-flow li{padding:12px 11px;border-color:#dfe6ef;border-top-color:#7192bd;border-radius:8px;background:#f1f5fa}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-flow h3{font-size:.86rem;color:#243954}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-flow p{font-size:.74rem;line-height:1.55;color:#647187}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-challenges{gap:10px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-challenges article{padding:13px 14px;border:1px solid #e0e6ed;border-left:3px solid #8ba5c7;border-radius:8px;background:#fff}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-challenges h3{font-size:.88rem;margin:6px 0}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-challenges p{font-size:.78rem;line-height:1.6;color:#647187}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation{padding-top:21px;border-color:#e0e6ed}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary{margin:12px 0}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-item{min-width:0;padding:13px 14px;border:1px solid #e0e6ed;border-radius:8px;background:#fff}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-contribution,html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-validation{grid-column:1/-1}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary dt{margin-bottom:5px;color:#314762;font-size:.75rem;font-weight:750}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary dd{margin:0;color:#5e6c80;font-size:.8rem;line-height:1.62}
+html[data-ui-lang="en"] body.portfolio-site .case-evidence-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 17px;margin-top:13px;padding:11px 13px;border-radius:8px;background:#edf3fa}
+html[data-ui-lang="en"] body.portfolio-site .case-evidence-label{color:#65758c;font-size:.64rem;font-weight:750;letter-spacing:.1em}
+html[data-ui-lang="en"] body.portfolio-site .case-evidence-links a{color:#2458a6;font-size:.78rem;font-weight:650}
+html[data-ui-lang="en"] body.portfolio-site .case-public-boundary{margin:10px 0 0;color:#68768a;font-size:.75rem;line-height:1.6}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-long-form{max-width:900px;color:#435168;font-size:.91rem;line-height:1.8}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-long-form h2{margin-top:1.7rem;font-size:1.25rem}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-long-form figure{margin:16px 0;padding:10px;border:1px solid #e1e7ef;border-radius:9px;background:#fff}
+html[data-ui-lang="en"] body.portfolio-site .case-paper-long-form figcaption{color:#778398;font-size:.73rem;line-height:1.5}
+
+/* English About: short research profile, principles and selected work. */
+.about-en-only{display:none}
+html[data-ui-lang="en"] .about-zh-only{display:none!important}
+html[data-ui-lang="en"] .about-en-only{display:block}
+html[data-ui-lang="en"] .profile-page .about-english-name{display:none}
+html[data-ui-lang="en"] .about-statement,html[data-ui-lang="en"] .about-principles,html[data-ui-lang="en"] .about-current-work,html[data-ui-lang="en"] .about-collaboration{margin-top:18px;padding-top:17px;border-top:1px solid #e1e7ee}
+html[data-ui-lang="en"] .about-statement h2,html[data-ui-lang="en"] .about-principles h2,html[data-ui-lang="en"] .about-current-work h2,html[data-ui-lang="en"] .about-collaboration h2{margin:0 0 8px;color:#1d2c42;font-size:1.2rem;font-weight:730}
+html[data-ui-lang="en"] .about-statement>p:last-child,html[data-ui-lang="en"] .about-current-work>p,html[data-ui-lang="en"] .about-collaboration>p{max-width:790px;margin:0;color:#5d6b80;font-size:.88rem;line-height:1.7}
+html[data-ui-lang="en"] .about-principle-grid,html[data-ui-lang="en"] .about-work-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+html[data-ui-lang="en"] .about-principle-grid article,html[data-ui-lang="en"] .about-work-links a{padding:13px 15px;border:1px solid #e1e7ee;border-radius:9px;background:#fff}
+html[data-ui-lang="en"] .about-principle-grid article>span{color:#7890b0;font-size:.68rem;font-weight:750}
+html[data-ui-lang="en"] .about-principle-grid h3{margin:4px 0;font-size:.91rem}
+html[data-ui-lang="en"] .about-principle-grid p,html[data-ui-lang="en"] .about-work-links span{margin:0;color:#657187;font-size:.78rem;line-height:1.6}
+html[data-ui-lang="en"] .about-work-links a{display:flex;flex-direction:column;gap:3px;text-decoration:none}
+html[data-ui-lang="en"] .about-work-links strong{color:#243954;font-size:.85rem}
+html[data-ui-lang="en"] .about-collaboration .btn{margin-top:12px}
+@media(max-width:760px){html[data-ui-lang="en"] body.portfolio-site .case-paper-head{grid-template-columns:1fr}html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-grid{grid-template-columns:1fr}html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-contribution,html[data-ui-lang="en"] body.portfolio-site .case-paper-validation .case-summary-validation{grid-column:auto}}
+@media(max-width:560px){html[data-ui-lang="en"] body.portfolio-site .case-paper-metric-grid,html[data-ui-lang="en"] body.portfolio-site .case-paper-challenges,html[data-ui-lang="en"] .about-principle-grid,html[data-ui-lang="en"] .about-work-links{grid-template-columns:1fr}}
