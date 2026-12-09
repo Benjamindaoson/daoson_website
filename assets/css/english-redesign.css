@@ -302,3 +302,7 @@ html[data-ui-lang="en"] .profile-page .portfolio-page-header > p:not(.page-kicke
   html[data-ui-lang="en"] .knowledge-entry .knowledge-intro { display: block; }
   html[data-ui-lang="en"] .knowledge-entry .knowledge-entry-action { margin-top: 10px; }
 }
+
+/* Language isolation: the compact project-card partial is English-only. */
+.home-project-grid-en { display: none; }
+html[data-ui-lang="en"] .home-project-grid-en { display: grid; }
