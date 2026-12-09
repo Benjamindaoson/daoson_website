@@ -47,7 +47,8 @@ hide_sidebar: true
         <a href="{{ '/projects/' | relative_url }}"><span class="i18n i18n-zh">全部项目</span><span class="i18n i18n-en">All projects</span> <span aria-hidden="true">→</span></a>
       </nav>
     </div>
-    {% include selected-work.html %}
+    <div class="selected-work-zh-only">{% include selected-work.html %}</div>
+    {% include selected-work-en.html %}
     <div class="home-training-path">
       <p><span class="i18n i18n-zh">后训练实践</span><span class="i18n i18n-en">Post-training work</span></p>
       <div><a href="{{ '/projects/llm-fine-tuning/' | relative_url }}">SFT &amp; LLMOps <span aria-hidden="true">↗</span></a><a href="{{ '/projects/reward-modeling-lab/' | relative_url }}"><span class="i18n i18n-zh">奖励建模与偏好学习</span><span class="i18n i18n-en">Reward modeling &amp; preferences</span> <span aria-hidden="true">↗</span></a><a href="{{ '/projects/agentic-rl/' | relative_url }}">GRPO &amp; RLVR <span aria-hidden="true">↗</span></a></div>
