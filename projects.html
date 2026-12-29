@@ -17,6 +17,8 @@ bilingual: true
   </nav>
 </section>
 
+{% include wencore.html %}
+
 {% assign domains = "digital,physical" | split: "," %}
 {% for domain in domains %}
 {% assign domain_projects = site.data.projects | where: "domain", domain %}
