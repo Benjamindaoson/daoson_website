@@ -22,6 +22,7 @@ const homeFeatured = projects.filter(project => project.home_featured === true)
   .sort((a, b) => a.home_order - b.home_order)
 const base = String(config.baseurl || '').replace(/\/$/, '')
 const origin = new URL(config.url).origin
+const wenCoreUrl = 'https://benjamindaoson.github.io/WenCore/'
 const notesUrl = new URL(config.notes_url)
 const publicPages = ['index.html', 'projects/index.html', 'about/index.html', 'contact/index.html', 'resume/index.html']
 const pageUrl = page => new URL(`${base}/${page.replace(/index\.html$/, '')}`, origin)
@@ -36,6 +37,8 @@ function tags(html, name) {
 function localTarget(href, currentPage) {
   const url = new URL(href, pageUrl(currentPage))
   if (!['http:', 'https:'].includes(url.protocol) || url.origin !== origin) return null
+  // WenCore is independently deployed. Only the homepage and demo are linked.
+  if ([wenCoreUrl, wenCoreUrl + '#app'].includes(url.href)) return null
   // The notes site is a separate project on the same GitHub Pages origin.
   if (url.origin === notesUrl.origin && url.pathname.startsWith(notesUrl.pathname)) return null
   assert.ok(!base || url.pathname === base || url.pathname.startsWith(`${base}/`),
@@ -135,5 +138,14 @@ test('rendered portfolio links, anchors, and assets resolve under the Pages base
 test('published search includes the Pagefind runtime and UI assets', async () => {
   for (const path of ['pagefind/pagefind.js', 'pagefind/pagefind-ui.js', 'pagefind/pagefind-ui.css']) {
     await access(join(output, path))
+  }
+})
+
+test('WenCore product links open its standalone site and editor demo', async () => {
+  for (const page of ['index.html', 'projects/index.html']) {
+    const links = tags(await built(page), 'a').map(a => a.href)
+    for (const href of [wenCoreUrl, wenCoreUrl + '#app', 'https://github.com/Benjamindaoson/WenCore']) {
+      assert.ok(links.includes(href), page + ' missing ' + href)
+    }
   }
 })
